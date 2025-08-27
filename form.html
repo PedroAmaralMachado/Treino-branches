@@ -9,16 +9,21 @@
     <form>
         <label for="nome">
             Insira seu Nome: <input id="nome" name="nome">
-        </label>
+        </label><br>
         <label for="email">
             Insira seu email: <input id="email" name="email">
-        </label>
+        </label><br>
         <label for="email">
-            Insira seu telefone: <input id="telefone" name="telefone">
-        </label>
-        <button type="submit">Enviar</button>
+            Insira seu telefone: <input id="telefone" name="telefone" type="number">
+        </label><br>
+        <button type="submit" onclick="alerta()">Enviar</button>
         
     </form>
     
 </body>
+<script>
+    function alerta(){
+        alert("Formulário realizado com sucesso")
+    }
+</script>
 </html>
